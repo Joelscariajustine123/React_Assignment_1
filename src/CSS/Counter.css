@@ -1,0 +1,17 @@
+.counter{
+    display: flex;
+    justify-items: space-between;
+    justify-content: center;
+    gap: 30px;
+}
+.counter button{
+    width: 30px;
+    height: 30px;
+    /* border-radius: 50%; */
+    border: none;
+    background-color: #007bff;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    margin-top: 30px;
+}
