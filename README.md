@@ -2,7 +2,7 @@
 
 A simple counter application built using **React.js**. This project demonstrates the basics of React components, state management, and event handling.  
 
-🚀 **Live Demo:** [Click here to view](https://react-assignment-1-gvw7psojk-joel-scaria-justines-projects.vercel.app/)  
+🚀 **Live Demo:** [Click here to view](https://react-assignment-1-opal.vercel.app/)  
 
 ---
 
