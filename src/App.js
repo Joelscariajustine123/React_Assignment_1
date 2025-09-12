@@ -1,6 +1,7 @@
 import logo from './logo.svg';
 import './App.css';
 import Counter from './Components/Counter';
+import Counter1 from './Components/Counter1';
 import Heading from './Components/Header1';
 import Foot from './Components/Footer';
 
@@ -27,6 +28,7 @@ function App() {
       <div className='main'>
           <div className='counter1'> 
             <Counter/>
+            <Counter1/>
           </div>
           <Foot/>
       </div>

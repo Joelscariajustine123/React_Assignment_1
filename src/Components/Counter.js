@@ -27,10 +27,15 @@ class Counter extends Component{
 
     render(){
         return(
-            <div className='counter'>
-                <button onClick={()=>this.Decrement()}>-</button>
-                <h1>{this.state.counter}</h1>
-                <button onClick={()=>this.Increment()}>+</button>
+            <div>
+                <h1>Class Component</h1>
+                <div className='counter'>
+                    
+                    <button onClick={()=>this.Decrement()}>-</button>
+                    <h1>{this.state.counter}</h1>
+                    <button onClick={()=>this.Increment()}>+</button>
+                    <br></br>
+                </div>
             </div>
         )
     }

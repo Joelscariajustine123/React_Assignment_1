@@ -23,6 +23,7 @@ code {
   justify-items: center;
   align-items: center;
   justify-content: center;
-  display: flex;
+  /* display: flex; */
   background-color: aqua;
+  padding-top: 10%;
 }
